@@ -1,0 +1,14 @@
+CORRECTNESS CHECK
+--------------------------------------------------
+Insertion Sort: [1, 2, 5, 5, 6, 9]
+Merge Sort    : [1, 2, 5, 5, 6, 9]
+Quick Sort    : [1, 2, 5, 5, 6, 9]
+Expected      : [1, 2, 5, 5, 6, 9]
+Status        : All algorithms are correct ✅
+
+
+SORTING PERFORMANCE ANALYZER (SPA)
+================================================================================
+Dataset              Insertion(ms)      Merge(ms)       Quick(ms)      
+================================================================================
+Random_1000          24.178             1.900           0.816    
